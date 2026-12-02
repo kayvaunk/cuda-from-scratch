@@ -1,0 +1,23 @@
+# Build output
+build/
+bin/
+*.o
+*.obj
+*.out
+*.exe
+*.so
+*.a
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# Profiler output
+*.nsys-rep
+*.qdrep
+*.sqlite
+
+# Editors
+.vscode/
+.idea/
