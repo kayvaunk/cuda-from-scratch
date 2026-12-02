@@ -1,0 +1,2 @@
+# Keep Linux line endings everywhere, since the code is built in WSL
+* text=auto eol=lf
